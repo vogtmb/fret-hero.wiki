@@ -6,7 +6,7 @@ ECE 287 Final Project, Fall 2026 · Michael Vogt and Josh Ward
 
 <img src="https://github.com/user-attachments/assets/0ccf88de-e22f-4d30-89b0-073e1eb4010f" alt="Fret Hero's rules page on the monitor, with the DE1-SoC board in front" width="380">
 
-*The rules page on the monitor, with the DE1-SoC board in front. Demo video: see [Pictures and Video](#6-pictures-and-video).*
+*The rules page on the monitor, with the DE1-SoC board in front. [Watch the demo video](https://youtube.com/shorts/npopjniJcqc).*
 
 ## Contents
 
@@ -329,7 +329,9 @@ The key decision was to drive everything from one song-position counter. The ren
 
 ## 6. Pictures and Video
 
-**Demo video:** link to be added.
+**Demo video:** [Fret Hero demo on YouTube](https://youtube.com/shorts/npopjniJcqc)
+
+[![Fret Hero demo video](https://img.youtube.com/vi/npopjniJcqc/0.jpg)](https://youtube.com/shorts/npopjniJcqc)
 
 <img src="https://github.com/user-attachments/assets/0ccf88de-e22f-4d30-89b0-073e1eb4010f" alt="Rules page on the monitor, with the DE1-SoC board in front" width="380">
 
