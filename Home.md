@@ -376,3 +376,6 @@ Before publishing, replace every LINK-... placeholder on this page:
        You don't need to post the issue.
   LINK-YOUTUBE: the address of the unlisted YouTube video.
 -->
+<img width="4284" height="5712" alt="IMG_2836" src="https://github.com/user-attachments/assets/0ccf88de-e22f-4d30-89b0-073e1eb4010f" />
+<img width="4284" height="5712" alt="IMG_2838" src="https://github.com/user-attachments/assets/8e8039fc-730a-4e96-9ccf-c589dbb4d2fe" />
+<img width="5712" height="4284" alt="IMG_2835" src="https://github.com/user-attachments/assets/d9fe41f0-30de-470c-8f9e-be17f9363a3a" />
